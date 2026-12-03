@@ -29,14 +29,14 @@ type Palette = {
 };
 
 const FALLBACK_PALETTE: Palette = {
-  person: "#4a443c",
-  swarm: "#b5532f",
-  skeptic: "#857d72",
-  agent: "#2f6fb5",
-  shared: "#c98a1c",
-  rule: "#ddd5c8",
-  ink: "#1d1a16",
-  paper: "#f7f3ec",
+  person: "#b9b0a3",
+  swarm: "#e07a4f",
+  skeptic: "#7f766b",
+  agent: "#6ea3e6",
+  shared: "#e6b04a",
+  rule: "#2c2823",
+  ink: "#ece6dc",
+  paper: "#141210",
 };
 
 function readPalette(): Palette {

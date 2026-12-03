@@ -2,16 +2,16 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --paper: #f7f3ec;
-  --paper-2: #efe9df;
-  --ink: #1d1a16;
-  --ink-2: #4a443c;
-  --ink-3: #857d72;
-  --rule: #ddd5c8;
-  --accent: #b5532f;
-  --accent-2: #e07a4f;
-  --agent: #2f6fb5;
-  --shared: #c98a1c;
+  --paper: #141210;
+  --paper-2: #1c1916;
+  --ink: #ece6dc;
+  --ink-2: #b9b0a3;
+  --ink-3: #7f766b;
+  --rule: #2c2823;
+  --accent: #e07a4f;
+  --accent-2: #f0a37e;
+  --agent: #6ea3e6;
+  --shared: #e6b04a;
 }
 
 @theme inline {
@@ -31,7 +31,7 @@
 }
 
 html {
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 body {
