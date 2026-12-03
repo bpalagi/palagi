@@ -2,7 +2,7 @@
 
 import { Canvas, useFrame } from "@react-three/fiber";
 import { ContactShadows, Html, Line, OrbitControls, useGLTF } from "@react-three/drei";
-import { Suspense, useMemo, useRef, useSyncExternalStore } from "react";
+import { Suspense, useMemo, useRef } from "react";
 import * as THREE from "three";
 import {
   MAX_PEOPLE,
@@ -54,21 +54,8 @@ function readPalette(): Palette {
   };
 }
 
-function subscribeTheme(cb: () => void) {
-  const obs = new MutationObserver(cb);
-  obs.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-  return () => obs.disconnect();
-}
-const getThemeKey = () => document.documentElement.className;
-const getThemeKeyServer = () => "";
-
 function usePalette(): Palette {
-  const themeKey = useSyncExternalStore(subscribeTheme, getThemeKey, getThemeKeyServer);
-  return useMemo(
-    () => (typeof window === "undefined" ? FALLBACK_PALETTE : readPalette()),
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- themeKey drives re-read
-    [themeKey],
-  );
+  return useMemo(() => (typeof window === "undefined" ? FALLBACK_PALETTE : readPalette()), []);
 }
 
 type Kit = Record<

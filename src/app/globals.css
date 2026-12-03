@@ -1,8 +1,6 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
   --paper: #f7f3ec;
   --paper-2: #efe9df;
@@ -14,19 +12,6 @@
   --accent-2: #e07a4f;
   --agent: #2f6fb5;
   --shared: #c98a1c;
-}
-
-.dark {
-  --paper: #141210;
-  --paper-2: #1c1916;
-  --ink: #ece6dc;
-  --ink-2: #b9b0a3;
-  --ink-3: #7f766b;
-  --rule: #2c2823;
-  --accent: #e07a4f;
-  --accent-2: #f0a37e;
-  --agent: #6ea3e6;
-  --shared: #e6b04a;
 }
 
 @theme inline {
@@ -47,9 +32,6 @@
 
 html {
   color-scheme: light;
-}
-html.dark {
-  color-scheme: dark;
 }
 
 body {

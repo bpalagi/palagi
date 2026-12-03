@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { nav, site } from "@/lib/site";
-import { ThemeToggle } from "./ThemeToggle";
 
 export function SiteNav() {
   const pathname = usePathname();
@@ -43,7 +42,6 @@ export function SiteNav() {
           >
             Get in touch
           </a>
-          <ThemeToggle />
         </nav>
       </div>
     </header>
